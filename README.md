@@ -57,3 +57,4 @@ src/
 - Authentication is a UI-only mock (any email/password is accepted) — wire it up to a real API before using this in production.
 - The "Download PDF" button uses `window.print()` with a dedicated print stylesheet (`.print-area` in `index.css`) rather than a PDF-generation library, so it works with zero extra dependencies — pick "Save as PDF" in the print dialog.
 - To extend this into a fuller ERP, natural next modules would be: Inventory, Invoicing/Billing, HR/Attendance, and a real backend (auth, database, role-based permissions).
+# fe-ERP
